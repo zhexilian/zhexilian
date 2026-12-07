@@ -2,7 +2,7 @@
 
 <!--
 **zhexilian/zhexilian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
+:fire:Now I'm a VLM/VLA intern (Perception multimodal group) in **NIO motors**  
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
@@ -20,8 +20,6 @@ Here are some ideas to get you started:
 </picture>  
 
 I'm **zhexi lian**, a Ph.D. student from Tongji University.  
-
-:fire:Now I'm a VLM/VLA intern (Perception multimodal group) in **NIO motors**  
 
 🤔**Research interests**: E2E/VLA autonomous driving (planning); VLM for scene intelligence; Reinforcement learning
 
